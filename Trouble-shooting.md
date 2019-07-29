@@ -16,13 +16,6 @@ A. `pip install --upgrade numpy` 를 통해 numpy를 최신버전으로 업데�
 
 Q. LINUX 운영체제에서 텐서보드에 값이 올라가지 않는 경우 
 
-A. 코드 내부 `Write_Summary` 함수 가장 마지막에 `self.Summary.flush()` 코드를 넣어주세요! 
-`    def Write_Summray(self, reward, loss, success, game_level, episode):
-        self.Summary.add_summary(
-            self.sess.run(self.Merge, feed_dict={self.summary_loss: loss,
-                                                 self.summary_reward: reward,
-                                                 self.summary_success: success,
-                                                 self.summary_game_level: game_level}), episode)
-        self.Summary.flush()`
-
+A. 아래 그림과 같이 코드 내부 `Write_Summary` 함수 가장 마지막에 `self.Summary.flush()` 코드를 넣어주세요! 
+![](https://www.dropbox.com/s/h1ovbhu0boip7on/01.png?dl=0)
 =====

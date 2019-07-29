@@ -18,5 +18,5 @@ Q. LINUX 운영체제에서 텐서보드에 값이 올라가지 않는 경우
 
 A. 아래 그림과 같이 코드 내부 `Write_Summary` 함수 가장 마지막에 `self.Summary.flush()` 코드를 넣어주세요! 
 
-![](https://www.dropbox.com/s/h1ovbhu0boip7on/01.png?dl=0)
+![](https://www.dropbox.com/preview/ML-agents_word/image/01.png)
 =====

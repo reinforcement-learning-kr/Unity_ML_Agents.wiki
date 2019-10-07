@@ -2,7 +2,7 @@
 
 =====
 
-Q. Unity에서 Create에서 ML agent가 나오지 않을 때
+Q. Unity의 프로젝트뷰에서 마우스 오른쪽을 클릭했을 때 Create에서 ML agent가 나오지 않는 경우
 
 A. Agent 혹은 Academy 스크립트를 프리팹에 적용하셨는지 확인해보시고, Compile Error가 나지 않았는지 확인해주세요
 

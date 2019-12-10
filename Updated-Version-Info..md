@@ -1,6 +1,6 @@
 ===============
 
-## ML-Agent Update Infro
+## ML-Agent Update Info
 
 [0.9]()
 

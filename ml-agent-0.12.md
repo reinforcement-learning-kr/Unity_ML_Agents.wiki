@@ -15,11 +15,11 @@
 
 ### 사소한 수정 및 향상
 
+- RayPreception3D에서 vertical offset parameter의 버그를 수정하였습니다. 이는 기존 관측에 영향을 줄 겁니다; 자세한 사안은 [변경 가이드](https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Migrating.md)를 확인하세요. ([#2823](https://github.com/Unity-Technologies/ml-agents/pull/2823))
+- 시각 관측에서 높이와 너비 차원이 바뀌었던 버그를 수정하였습니다. ([#2919](https://github.com/Unity-Technologies/ml-agents/pull/2919))
+- 메모리와 기존 행동이 환경과 트레이너 간에 더 이상 전달되지 않습니다. 이제는 트레이너와 인터페이스에 저장됩니다. 이 변경사안은 저수준 API에 영향을 끼치지만 기존 모델들은 호환됩니다. ([#2795](https://github.com/Unity-Technologies/ml-agents/pull/2795), [#2913](https://github.com/Unity-Technologies/ml-agents/pull/2913))
 - 
 
-A bug in how RayPerception3D used the vertical offset parameters was fixed. This may cause a behavior change in your observations; see the Migration Guide for more details. (#2823)
-A bug which swapped the height and width dimensions in visual observation was fixed. (#2919)
-Memories and previous actions are no longer passed between the environment and the trainer. These are now saved by the trainer and at inference. This affects the low-level API but existing models are still compatible. (#2795, #2913)
 Unity Inference Engine (Barracuda) was upgraded to 0.3.2, and it is now installed via the Unity Package Manager. Please see the Barracuda release notes for the list of changes.
 An issue with setting num_batches_per_epoch past the number of batches in the buffer while using recurrent and BC was fixed (#2965)
 Addressed an issue with setting pretraining steps to 0 (continuous pretraining) (#2977)

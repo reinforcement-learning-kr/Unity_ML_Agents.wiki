@@ -1,4 +1,4 @@
-## ML-Agents v0.8에서 v0.9로 마이그레이션
+## ML-Agents v0.8에서 v0.9로 버전 업데이트
 
 ### 주요 변경 사항
 
@@ -8,7 +8,7 @@
 
 - 이전에는 콘솔창에 보이는 스텝이 모든 환경에 대한 하나의 스텝과 대응되었었지만 이제는 각 환경 즉, `num_envs`에 대응됩니다. (i.e.,  steps).
 
-### 마이그레이션 단계
+### 버전 업데이트 단계
 
 - 구성 파일에서 다음 매개 변수를 재정의하는 경우 최상위 구성에서 매개 변수를 제거하고 아래 단계를 수행하십시오. :
     - `gamma`: 새로운 `extrinsic` 보상을 정의하고 이를 `gamma`로 설정하십시오.
@@ -72,7 +72,7 @@
 
 - 여러 환경들을 사용하여 학습을 진행할 때, 전에는 모든 환경에 대한 전체적인 학습 스텝이 TensorBoard에 기록되었었지만, 이제는 각 환경에 대한 스텝 수가 기록됩니다.
 
-워크플로우 변경에 대한 자세한 내용은 ([마이그레이션](https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Migrating.md))을 참조하시기 바랍니다.
+워크플로우 변경에 대한 자세한 내용은 ([버전 업데이트](https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Migrating.md))을 참조하시기 바랍니다.
 
 ### 알려진 문제
 드문 경우지만, Winodows에서 `Ctrl+C` 를 통해 종료할 때 모델이 저장되지 않을 수 있습니다. 이 문제가 발생할 경우, `mlagents-learn` 명령어에 `--load` 매개변수를 추가하여 모델을 다시 로드하고 다시 저장해 보시기 바랍니다.

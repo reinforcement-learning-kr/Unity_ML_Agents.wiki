@@ -1,3 +1,21 @@
+## ML-Agents v0.8에서 v0.9로 마이그레이션
+
+### 주요 변경 사항
+
+- `trainer_config.yaml` 파일에 호기심을 포함하여 보상 신호들이 새롭게 정의되었습니다..
+
+- 여러 환경들을 사용할 때, 모든 스텝이 텐서보드에 기록됩니다.
+
+- 이전에는 콘솔창에 보이는 스텝이 모든 환경에 대한 하나의 스텝과 대응되었었지만 이제는 각 환경 즉, `num_envs`에 대응됩니다. (i.e.,  steps).
+
+### 마이그레이션 단계
+
+- 구성 파일에서 다음 매개 변수를 재정의하는 경우 최상위 구성에서 매개 변수를 제거하고 아래 단계를 수행하십시오. :
+    - `gamma`: 새로운 `extrinsic` 보상을 정의하고 이를 `gamma`로 설정하십시오.
+    - `use_curiosity`, `curiosity_strength`, `curiosity_enc_size`: `curiosity` 보상을 정의하고 이 보상의 `strength` 를 `curiosity_strength`에, `encoding_size` 를 `curiosity_enc_size`에 설정하십시오. 이전의 행동을 따라할 수 있게하기 위해 `gamma` 값과 동일한 값을 `extrinsic` 에 설정하십시오. 보상 신호 정의에 대해서 자세히 알고싶으시면 ([Reward Signals](https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Reward-Signals.md))를 참조하시기 바랍니다.
+
+- 여러 환경을 돌릴 때 텐서보드에 기록되는 스텝은 v0.8과 v0.9와 다르기 때문에 비교할 수 없습니다. 두 버전의 정확한 비교를 위해서 v0.8 에서 기록된 스텝 수에 `num_envs` 를 곱하십시오. 설정의 `max_steps` 또한 적절히 수정하시기바랍니다.
+
 ## 0.9 수정사항
 
 [ML-Agents Beta 0.9.0](https://github.com/Unity-Technologies/ml-agents/releases/tag/0.9.0)

@@ -54,7 +54,7 @@
 
 - Gym Wrapper 및 여러 시각적 관측들에 대한 지원이 추가되었습니다. ([#2192](https://github.com/Unity-Technologies/ml-agents/pull/2192))
 
-- 한국어 설명서 및 한글화가 추가되었습니다. ((https://github.com/Unity-Technologies/ml-agents/pull/2219)), ([#2356](https://github.com/Unity-Technologies/ml-agents/pull/2356)))
+- 한국어 설명서 및 한글화가 추가되었습니다. ([#2219](https://github.com/Unity-Technologies/ml-agents/pull/2219)), ([#2356](https://github.com/Unity-Technologies/ml-agents/pull/2356)))
 
 - `SubprocessEnvManager` 를 위한 사용자 재설정 매개변수를 수정하였습니다. ([#2242](https://github.com/Unity-Technologies/ml-agents/pull/2242))
 
